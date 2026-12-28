@@ -1,0 +1,13 @@
+unity/Library/
+unity/Temp/
+unity/Obj/
+unity/Logs/
+unity/UserSettings/
+unity/Builds/
+*.csproj
+*.sln
+*.slnx
+.vs/
+.vscode/
+__pycache__/
+.pytest_cache/

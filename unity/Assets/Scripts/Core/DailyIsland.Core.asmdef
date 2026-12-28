@@ -1,0 +1,7 @@
+{
+  "name": "DailyIsland.Core",
+  "rootNamespace": "DailyIsland.Core",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}
